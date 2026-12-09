@@ -1,0 +1,5 @@
+-r requirements.txt
+reportlab>=3.6
+pillow>=10
+arabic-reshaper>=3.0
+python-bidi>=0.4

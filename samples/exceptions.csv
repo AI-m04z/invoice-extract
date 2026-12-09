@@ -1,0 +1,4 @@
+﻿source_file,vendor,invoice_no,date,total,tax,currency,confidence,flags
+04_scanned_receipt.pdf,,,,,,,0.0,missing_invoice_no; missing_vendor; missing_date; missing_total; no_text_layer_needs_ocr
+05_nile_supplies_copy.pdf,Nile Office Supplies,NS-2026-0142,2026-11-03,1140.0,140.0,EGP,0.8,date_ambiguous_dmy; duplicate_of:01_nile_supplies.pdf
+06_missing_number.pdf,Cairo Packaging Co,,2026-11-15,912.0,,EGP,1.0,missing_invoice_no
