@@ -88,3 +88,7 @@ python3 -m unittest discover -s tests                   # 20 tests
 The client sends 10 sample invoices. I add rules until those 10 come out right, run the whole folder,
 and deliver the workbook plus the exception list. If the folder is small and the layouts repeat, that
 is a fixed price; if every supplier is different, it is priced per layout.
+
+## Author and license
+
+Written by Moaz Mohamed Mostafa. Released under the MIT license; see [LICENSE](LICENSE).
